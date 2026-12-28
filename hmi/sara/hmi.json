@@ -1,0 +1,13 @@
+{
+  "format": "otee.hmi/1",
+  "id": "sara",
+  "name": "sara",
+  "services": [
+    {
+      "id": "plc",
+      "name": "PLC",
+      "type": "runtime"
+    }
+  ],
+  "tags": []
+}
