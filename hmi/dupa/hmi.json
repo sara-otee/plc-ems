@@ -1,0 +1,13 @@
+{
+  "format": "otee.hmi/1",
+  "id": "dupa",
+  "name": "dupa",
+  "services": [
+    {
+      "id": "plc",
+      "name": "PLC",
+      "type": "runtime"
+    }
+  ],
+  "tags": []
+}
